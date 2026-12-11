@@ -1,0 +1,46 @@
+		 
+----------------------------------------------------------- 
+ 	KEYLOGGER
+------------------------------------------------------------- 	
+
+      Foi explicado em curso dentro de um ambiente de teste controlado, a criação de um malware ( keylogger ) que capta o que o usuario digita no teclado, onde o script pega os dados digitados no teclado durante a execução do sistema operacional, seja na utilização em sites, programas de computador ou arquivos. O script utilizado como exemplo, se baseia na linguagem python, onde é explicado o seu funcionamento basico e seu ciclo de execução, desde a gravação dos dados do teclado no arquivo destino em formato " .txt "  até o envio para o email da pessoa mal intencionada que criou o malware. 
+      Há tambem o modo como ele é executado no sistema operacional, geralmente em segundo plano e praticamente invisivel a antivirus e firewalls ( quando não bem configurados)
+      O script principal feito a partir da utilização de uma biblioteca Python, foi originalmente criado para registrar o que é digitado pelo usuario para realizar determinadas chamadas de função dentro da programação de sites, teste de projetos ou desenvolvimento de interfaces de sistemas empresariais, mas foi utilizado tambem para fins maliciosos, o que resultou na criação deste malware
+        
+------------------------------------------------------------- 
+               RANSOMWARE
+-------------------------------------------------------------- 
+
+    Um malware que criptografa dados, bloqueando o acesso a determinadas pastas ou arquivos e que geralmente o criminoso pede um "resgate" em dinheiro a ser realizado pela vitima  para liberar a senha de acesso a esses arquivos
+       O script é basicamente um algoritmo que busca um arquivo alvo, abre este arquivo e lê todo seu conteudo. Apos a leitura, ele criptografa todos os dados e cria uma chave de bloqueio para acesso a este arquivo e logo apos a criptografia, ele sobrescreve todo o conteudo do arquivo por dados criptografados, assim, quando o usuario abrir o arquivo, vai aparecer diversos caracteres diferentes, dificultando a leitura. 
+        O algoritmo possui tambem uma outra função que  busca arquivos continuamente e salva todos eles  em uma lista para ser criptografado de uma só vez. Quando atinge as condições programadas pelo criminoso, é feita a   criptografia automatica e gerada uma chave de desbloqueio desses arquivos, alem disso, é enviado um email com a senha e os dados criptografados para o criminoso, tudo feito dentro da maquina da vitima  
+
+ 
+--------------------------------------------------------------------------------------
+            MEDIDAS DE PREVENÇÃO E DEFESA
+--------------------------------------------------------------------------------------
+
+* Antivirus atualizado
+
+        O antivirus observa alem dos conhecidos virus e malwares da internet,  tambem observa atividades suspeitas ou incomuns realizadas pelo sistema operacional e programas em geral.       Como ele fica analisando os processos executados no computador em tempo real, ele consegue identificar possiveis ameaças com base no registro de atividades comuns do usuario, adotando as tecnicas de machine learning e aprimorando sua varredura por softwares mal intencionados.
+
+
+* Firewall bem configurado
+
+         Monitora a entrada e saida das atividades na rede, podendo identificar atividades suspeitas como a comunicação pela internet de forma suspeita, como no exemplo, o envio de emails em curto intervalo de tempo ou emails incomuns sem o devido costume do usuario       
+      
+
+* Consciencia do usuario
+ 
+       A informação a respeito destas ameaças da internet, ajuda a evitar os casos mais faceis de infecção por virus ou malwares, reduzindo os problemas com a privacidade ou segurança na internet. Ja os casos mais avançados, o proprio antivirus e o firewall conseguem realizar este trabalho com mais facilidade.
+         Outra ação importante que precisa ser monitorada  é  a atividade dentro da internet, como o acesso a sites e links duvidosos, incluindo propagandas ou premiações exageradas, anexos de emails falsos enviados por criminosos contendo arquivos infectados etc. A tecnica utilizada para obter os dados de usuario e posteriormente a invasão de privacidade é conhecida como engenharia social. Ela consiste em ações coordenadas pelos criminosos que utilizam emails falsos se passando por empresas conhecidas, como orgãos do governo, empresas de telefonia, empresas de energia ou oferecendo premiações falsas, ajuda financeira de facil acesso e etc
+      A conscientização dentro de empresas em geral, tambem ajuda no conhecimento desses problemas na internet, afim de evitar vazamento de dados ou exposição a estes ataques de cibercriminosos 
+
+
+
+
+
+
+
+
+
